@@ -1,0 +1,84 @@
+*{
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+   font-family: Arial, sans-serif;
+}
+body{
+    /* flexbox*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.todo-container{
+    text-align: center;
+    padding: 20px;
+    width: 650px;
+    background-color: white;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+
+}
+
+h1{
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+input{
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius:  4px;
+}
+
+button{
+   padding: 10px;
+   border: none;
+   background-color: #007bff;
+   color: white;
+   cursor: pointer; 
+   border-radius: 4px;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+li{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    text-align: start;
+}
+
+li:last-child{
+    border-bottom: none;
+}
+li:double-button{
+   justify-content: left;
+}
+
+.delete-btn{
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    align-self: flex-end;
+}
+.edit-btn{
+    background-color: #5fff4d;
+    color: black;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-left: 10px;
+}
